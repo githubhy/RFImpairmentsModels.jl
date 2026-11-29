@@ -37,6 +37,10 @@ include("NonLinearPA.jl")
 export initNonLinearPA
 export addNonLinearPA, addNonLinearPA!
 
+# --- Receiver-generated additive DC offset
+include("DCOffset.jl")
+export initDCOffset, addDCOffset, addDCOffset!
+
 
 end
 

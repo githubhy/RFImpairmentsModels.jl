@@ -1,0 +1,24 @@
+test_causal_fir_alignment (test_simulate.TestSimulation.test_causal_fir_alignment) ... ok
+test_cfo_sign_and_phase (test_simulate.TestSimulation.test_cfo_sign_and_phase) ... ok
+test_clean_ofdm (test_simulate.TestSimulation.test_clean_ofdm) ... ok
+test_dc_psd (test_simulate.TestSimulation.test_dc_psd) ... ok
+test_decimation (test_simulate.TestSimulation.test_decimation) ... ok
+test_determinism (test_simulate.TestSimulation.test_determinism) ... ok
+test_iq_gain_identity_and_phase (test_simulate.TestSimulation.test_iq_gain_identity_and_phase) ... ok
+test_matched_iq_dc_commute (test_simulate.TestSimulation.test_matched_iq_dc_commute) ... ok
+test_near_coincident_tones (test_simulate.TestSimulation.test_near_coincident_tones) ... ok
+test_order_rotates_dc (test_simulate.TestSimulation.test_order_rotates_dc) ... ok
+test_pn_rapp (test_simulate.TestSimulation.test_pn_rapp) ... ok
+test_quantization (test_simulate.TestSimulation.test_quantization) ... ok
+test_tone_fit (test_simulate.TestSimulation.test_tone_fit) ... ok
+test_freeze_and_causality (test_fixed_dc.TestTracker.test_freeze_and_causality) ... ok
+test_linearized_step (test_fixed_dc.TestTracker.test_linearized_step) ... ok
+test_rails_and_state_width (test_fixed_dc.TestTracker.test_rails_and_state_width) ... ok
+test_round_signed_ties (test_fixed_dc.TestTracker.test_round_signed_ties) ... ok
+test_state_validation (test_fixed_dc.TestTracker.test_state_validation) ... ok
+test_step_and_deadband (test_fixed_dc.TestTracker.test_step_and_deadband) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.232s
+
+OK

@@ -1,0 +1,62 @@
+20 MHz -48 ppm seed 2701: 144 rows (3.1s)
+20 MHz -48 ppm seed 2702: 288 rows (6.0s)
+20 MHz -48 ppm seed 2703: 432 rows (9.0s)
+20 MHz -5 ppm seed 2701: 576 rows (12.0s)
+20 MHz -5 ppm seed 2702: 720 rows (14.9s)
+20 MHz -5 ppm seed 2703: 864 rows (17.8s)
+20 MHz +0 ppm seed 2701: 1008 rows (20.6s)
+20 MHz +0 ppm seed 2702: 1152 rows (23.4s)
+20 MHz +0 ppm seed 2703: 1296 rows (26.2s)
+20 MHz +5 ppm seed 2701: 1440 rows (29.2s)
+20 MHz +5 ppm seed 2702: 1584 rows (32.0s)
+20 MHz +5 ppm seed 2703: 1728 rows (34.9s)
+20 MHz +48 ppm seed 2701: 1872 rows (37.9s)
+20 MHz +48 ppm seed 2702: 2016 rows (40.7s)
+20 MHz +48 ppm seed 2703: 2160 rows (43.5s)
+100 MHz -48 ppm seed 2701: 2256 rows (44.1s)
+100 MHz -48 ppm seed 2702: 2352 rows (44.7s)
+100 MHz -48 ppm seed 2703: 2448 rows (45.3s)
+100 MHz -5 ppm seed 2701: 2544 rows (45.9s)
+100 MHz -5 ppm seed 2702: 2640 rows (46.5s)
+100 MHz -5 ppm seed 2703: 2736 rows (47.1s)
+100 MHz +0 ppm seed 2701: 2832 rows (47.6s)
+100 MHz +0 ppm seed 2702: 2928 rows (48.1s)
+100 MHz +0 ppm seed 2703: 3024 rows (48.6s)
+100 MHz +5 ppm seed 2701: 3120 rows (49.2s)
+100 MHz +5 ppm seed 2702: 3216 rows (49.8s)
+100 MHz +5 ppm seed 2703: 3312 rows (50.4s)
+100 MHz +48 ppm seed 2701: 3408 rows (51.1s)
+100 MHz +48 ppm seed 2702: 3504 rows (51.7s)
+100 MHz +48 ppm seed 2703: 3600 rows (52.3s)
+{
+  "fs": 122880000.0,
+  "fc": 3500000000.0,
+  "nfft": 4096,
+  "scs": 30000.0,
+  "train": 16384,
+  "valid": 8192,
+  "guard": 1024,
+  "symbols": 7,
+  "rms": 0.22,
+  "snr": 35.0,
+  "iq_g": -25.0,
+  "iq_phi_deg": 3,
+  "linewidth": 10.0,
+  "backoff": 12.0,
+  "smoothness": 3.0,
+  "seeds": [
+    2701,
+    2702,
+    2703
+  ],
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "python": "3.13.5",
+  "rows": 3600,
+  "loaded_rows": 108,
+  "elapsed_s": 53.73931050300598,
+  "filter_ripple_db": 0.0007428845706838389,
+  "filter_stopband_db": -88.97349161160687,
+  "max_adc_clips": 0,
+  "max_dfe_clips": 0
+}

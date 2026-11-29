@@ -1,0 +1,7 @@
+20 MHz {'DICR': -83.21375189876477, 'ICDR': -33.116947364478754, 'ICTR': -82.81333517996097}
+100 MHz {'DICR': -83.1659393979817, 'ICDR': -33.116675555735576, 'ICTR': -82.77949491839222}
+PASS: 3600 unique campaign rows, 108 loaded rows, 297 stress rows; all groups and power conversions verified.
+929ebf1312ddd75e9665a01d30e3b8f59c8c9c044c98bb95438652f348ba0d10 campaign.csv
+e6d66d42e0ca7706a900da05918af1ac2940704f0fb40fcfcb62ce785f604d9d loaded_calibration.csv
+3b9ae018ae701b4a5bf1d5a8d7be13d04d85da9aa6a4c6b2f377cb3f0d9449c1 sensitivity.csv
+d2437405998e87af26e2b273ec6aa76c43f7ecd5357e5bf25b688be4f6f11917 traces.json
