@@ -1,0 +1,58 @@
+[
+  {
+    "name": "b10_d4_recall",
+    "cycles": 886,
+    "accepted": 801,
+    "outputs": 197,
+    "saturation_components": 39,
+    "independent_oracle_equal": true
+  },
+  {
+    "name": "b12_d4_recall",
+    "cycles": 886,
+    "accepted": 801,
+    "outputs": 197,
+    "saturation_components": 37,
+    "independent_oracle_equal": true
+  },
+  {
+    "name": "b14_d1_reset",
+    "cycles": 886,
+    "accepted": 801,
+    "outputs": 786,
+    "saturation_components": 0,
+    "independent_oracle_equal": true
+  },
+  {
+    "name": "b12_d1_recall",
+    "cycles": 886,
+    "accepted": 801,
+    "outputs": 786,
+    "saturation_components": 36,
+    "independent_oracle_equal": true
+  },
+  {
+    "name": "rails_saturation",
+    "cycles": 81,
+    "accepted": 64,
+    "outputs": 64,
+    "saturation_components": 170,
+    "independent_oracle_equal": true
+  },
+  {
+    "name": "scale_headroom",
+    "cycles": 517,
+    "accepted": 500,
+    "outputs": 125,
+    "saturation_components": 0,
+    "independent_oracle_equal": true
+  },
+  {
+    "name": "impulse",
+    "cycles": 225,
+    "accepted": 209,
+    "outputs": 53,
+    "saturation_components": 0,
+    "independent_oracle_equal": true
+  }
+]

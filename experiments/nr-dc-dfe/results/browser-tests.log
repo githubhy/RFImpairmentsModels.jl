@@ -1,0 +1,2 @@
+Default: 100 MHz · 168 kHz CFO · 32 reference LSB per branch · 12-bit ADC. D→I→C→R: -83.17 dBFS coherent residual; I→C→D→R: -33.12 dBFS. Difference 50.0 dB. No extrapolation outside simulated points.
+PASS: 120 campaign selections, spectrum order changes, 30 sensitivity selections, normalization, mobile viewport; no browser JS errors

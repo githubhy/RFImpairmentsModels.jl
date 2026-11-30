@@ -1,0 +1,13 @@
+--- a/src/RFImpairmentsModels.jl
++++ b/src/RFImpairmentsModels.jl
+@@ -32,6 +32,10 @@
+ include("NonLinearPA.jl")
+ export initNonLinearPA
+ export addNonLinearPA, addNonLinearPA!
++
++include("DCOffset.jl")
++export initDCOffset, addDCOffset, addDCOffset!
++
+ 
+ 
+ end

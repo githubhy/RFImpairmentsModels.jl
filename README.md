@@ -26,3 +26,7 @@ The package is in early development stage and not registered at the moment. You 
 
 
         ] add  https://github.com/JuliaTelecom/RFImpairmentsModels.git
+
+## Receiver DC offset and NR DFE experiment
+
+`initDCOffset(i, q)` constructs a constant complex additive receiver offset in sample units. Apply it with `addDCOffset(x, model)`, `addDCOffset!(y, x, model)`, or `addDCOffset!(x, model)` for complex floating-point samples. See [the reviewed NR DFE experiment](experiments/nr-dc-dfe/README.md), [offline interactive report](experiments/nr-dc-dfe/report.html), and [qualification review](experiments/nr-dc-dfe/REVIEW.md). Python numerical results are simulated, not hardware measurements. Julia runtime qualification remains a separate gate.

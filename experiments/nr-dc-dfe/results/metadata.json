@@ -1,0 +1,32 @@
+{
+  "fs": 122880000.0,
+  "fc": 3500000000.0,
+  "nfft": 4096,
+  "scs": 30000.0,
+  "train": 16384,
+  "valid": 8192,
+  "guard": 1024,
+  "symbols": 7,
+  "rms": 0.22,
+  "snr": 35.0,
+  "iq_g": -25.0,
+  "iq_phi_deg": 3,
+  "linewidth": 10.0,
+  "backoff": 12.0,
+  "smoothness": 3.0,
+  "seeds": [
+    2701,
+    2702,
+    2703
+  ],
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "python": "3.13.5",
+  "rows": 3600,
+  "loaded_rows": 108,
+  "elapsed_s": 53.73931050300598,
+  "filter_ripple_db": 0.0007428845706838389,
+  "filter_stopband_db": -88.97349161160687,
+  "max_adc_clips": 0,
+  "max_dfe_clips": 0
+}

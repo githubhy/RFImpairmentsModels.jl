@@ -113,9 +113,15 @@ function addNonLinearPA!(y::AbstractVector,x::AbstractVector,pa::PowerAmplifier)
         # ----------------------------------------------------
         # --- Apply Rapp model
         # ---------------------------------------------------- 
+       power = pa.power
        if pa.power == -1 
            # We do not have provided the theoretical power for the input, we need to estimate the input power to ensure saturation is done correctly 
            power = mean(abs2.(x))
+       end
+       # Avoid 0/0 for an all-zero signal at zero empirical input power.
+       if power == 0 && all(iszero, x)
+           fill!(y, zero(eltype(y)))
+           return
        end
        vSat     = sqrt(power) * pa.saturation
        p        = pa.smoothness
@@ -149,9 +155,9 @@ function addNonLinearPA!(y::AbstractVector,x::AbstractVector,pa::PowerAmplifier)
            y[n] = g * exp(1im*(ϕ+Ψ))
        end
    elseif pa isa Linear_PowerAmplifier
-       # Simply copy input 
+       # Apply the configured linear gain 
        for n ∈ eachindex(x)
-           y[n] = x[n]
+           y[n] = pa.linearGain * x[n]
        end
    end
 end

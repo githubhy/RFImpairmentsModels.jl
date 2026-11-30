@@ -1,0 +1,50 @@
+20 MHz -48 ppm seed 2701: 108 batch, 9 tracking (6.1s)
+20 MHz -48 ppm seed 2702: 216 batch, 18 tracking (12.6s)
+20 MHz -48 ppm seed 2703: 324 batch, 27 tracking (18.8s)
+20 MHz -5 ppm seed 2701: 432 batch, 36 tracking (25.4s)
+20 MHz -5 ppm seed 2702: 540 batch, 45 tracking (31.7s)
+20 MHz -5 ppm seed 2703: 648 batch, 54 tracking (37.8s)
+20 MHz +0 ppm seed 2701: 756 batch, 63 tracking (43.8s)
+20 MHz +0 ppm seed 2702: 864 batch, 72 tracking (50.2s)
+20 MHz +0 ppm seed 2703: 972 batch, 81 tracking (56.5s)
+20 MHz +5 ppm seed 2701: 1080 batch, 90 tracking (62.9s)
+20 MHz +5 ppm seed 2702: 1188 batch, 99 tracking (69.1s)
+20 MHz +5 ppm seed 2703: 1296 batch, 108 tracking (75.4s)
+20 MHz +48 ppm seed 2701: 1404 batch, 117 tracking (81.7s)
+20 MHz +48 ppm seed 2702: 1512 batch, 126 tracking (88.9s)
+20 MHz +48 ppm seed 2703: 1620 batch, 135 tracking (95.8s)
+100 MHz -48 ppm seed 2701: 1692 batch, 144 tracking (97.4s)
+100 MHz -48 ppm seed 2702: 1764 batch, 153 tracking (99.1s)
+100 MHz -48 ppm seed 2703: 1836 batch, 162 tracking (100.8s)
+100 MHz -5 ppm seed 2701: 1908 batch, 171 tracking (102.5s)
+100 MHz -5 ppm seed 2702: 1980 batch, 180 tracking (104.3s)
+100 MHz -5 ppm seed 2703: 2052 batch, 189 tracking (105.9s)
+100 MHz +0 ppm seed 2701: 2124 batch, 198 tracking (107.2s)
+100 MHz +0 ppm seed 2702: 2196 batch, 207 tracking (108.6s)
+100 MHz +0 ppm seed 2703: 2268 batch, 216 tracking (109.9s)
+100 MHz +5 ppm seed 2701: 2340 batch, 225 tracking (111.4s)
+100 MHz +5 ppm seed 2702: 2412 batch, 234 tracking (113.0s)
+100 MHz +5 ppm seed 2703: 2484 batch, 243 tracking (114.6s)
+100 MHz +48 ppm seed 2701: 2556 batch, 252 tracking (116.1s)
+100 MHz +48 ppm seed 2702: 2628 batch, 261 tracking (117.6s)
+100 MHz +48 ppm seed 2703: 2700 batch, 270 tracking (119.1s)
+{
+  "batch_rows": 2700,
+  "tracker_rows": 270,
+  "loaded_rows": 108,
+  "batch_budget_fail": 0,
+  "loaded_budget_fail": 0,
+  "tracker_budget_fail": 0,
+  "max_batch_rms": 4.471498179432587e-05,
+  "max_batch_peak": 0.00034526698300124393,
+  "max_tracker_rms": 0.00010348563900463632,
+  "max_tracker_peak": 0.00025449820455935397,
+  "batch_sat": 0,
+  "tracking_sat": 0,
+  "loaded_sat": 0,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "quick": false,
+  "elapsed_s": 121.77449584007263
+}

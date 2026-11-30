@@ -1,0 +1,29 @@
+[
+  {
+    "shift": 8,
+    "tau_us": 2.0792616686344934,
+    "pre_step_mean": 8.0552978515625,
+    "frozen_post_step_error": 3.9447021484375,
+    "settled_mean_error": 0.0019033495336771011,
+    "settled_rms_error": 0.039402344631520834,
+    "deadband_bound_lsb": 0.001953125
+  },
+  {
+    "shift": 10,
+    "tau_us": 8.32926366031926,
+    "pre_step_mean": 8.052719116210938,
+    "frozen_post_step_error": 3.9472808837890625,
+    "settled_mean_error": 0.0035431794822216034,
+    "settled_rms_error": 0.019009559914488286,
+    "deadband_bound_lsb": 0.0078125
+  },
+  {
+    "shift": 12,
+    "tau_us": 33.32926415732799,
+    "pre_step_mean": 8.00244140625,
+    "frozen_post_step_error": 3.99755859375,
+    "settled_mean_error": -0.008179515600204468,
+    "settled_rms_error": 0.011081263563301028,
+    "deadband_bound_lsb": 0.03125
+  }
+]

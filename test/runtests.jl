@@ -93,3 +93,6 @@ end
 
 
 end
+
+# Receiver DC and independently generated deterministic impairment vectors.
+include(joinpath(@__DIR__, "..", "experiments", "nr-dc-dfe", "julia", "test_package.jl"))

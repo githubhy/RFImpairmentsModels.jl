@@ -1,0 +1,12 @@
+{
+  "result": "PASS",
+  "nco_addresses": 65536,
+  "full_rom_bits": 2359296,
+  "quarter_rom_bits": 294930,
+  "quarter_single_copy_reduction_pct": 87.49923706054688,
+  "fir_vector_suites": 4,
+  "fir_direct_products_per_component": 193,
+  "fir_folded_products_per_component": 97,
+  "fir_vector_accumulator_components": 1160,
+  "fir_random_accumulator_components": 1400
+}

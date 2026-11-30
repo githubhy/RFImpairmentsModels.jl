@@ -1,0 +1,20 @@
+{
+  "batch_rows": 2700,
+  "tracker_rows": 270,
+  "loaded_rows": 108,
+  "batch_budget_fail": 0,
+  "loaded_budget_fail": 0,
+  "tracker_budget_fail": 0,
+  "max_batch_rms": 4.471498179432587e-05,
+  "max_batch_peak": 0.00034526698300124393,
+  "max_tracker_rms": 0.00010348563900463632,
+  "max_tracker_peak": 0.00025449820455935397,
+  "batch_sat": 0,
+  "tracking_sat": 0,
+  "loaded_sat": 0,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "quick": false,
+  "elapsed_s": 121.77449584007263
+}
