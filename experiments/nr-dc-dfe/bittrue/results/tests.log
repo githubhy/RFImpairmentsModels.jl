@@ -1,0 +1,21 @@
+test_coefficients_and_mem (test_bittrue.Arithmetic.test_coefficients_and_mem) ... ok
+test_config_invalid (test_bittrue.Arithmetic.test_config_invalid) ... ok
+test_nco_axes_phase_wrap_and_ties (test_bittrue.Arithmetic.test_nco_axes_phase_wrap_and_ties) ... ok
+test_non_power_of_two_divisor (test_bittrue.Arithmetic.test_non_power_of_two_divisor) ... ok
+test_pinned_sources (test_bittrue.Arithmetic.test_pinned_sources) ... ok
+test_rne_signed_exhaustive (test_bittrue.Arithmetic.test_rne_signed_exhaustive) ... ok
+test_sat_after_round (test_bittrue.Arithmetic.test_sat_after_round) ... ok
+test_tracker_gate_deadband (test_bittrue.Arithmetic.test_tracker_gate_deadband) ... ok
+test_width_bounds (test_bittrue.Arithmetic.test_width_bounds) ... ok
+test_all_vectors_against_independent_oracle (test_bittrue.Streaming.test_all_vectors_against_independent_oracle) ... ok
+test_batch_fir_causal_alignment (test_bittrue.Streaming.test_batch_fir_causal_alignment) ... ok
+test_gain_bank_recall_and_reset (test_bittrue.Streaming.test_gain_bank_recall_and_reset) ... ok
+test_impulse_decimation_timing (test_bittrue.Streaming.test_impulse_decimation_timing) ... ok
+test_integer_tone_projection (test_bittrue.Streaming.test_integer_tone_projection) ... ok
+test_reset_kills_pending_and_valid_bubble (test_bittrue.Streaming.test_reset_kills_pending_and_valid_bubble) ... ok
+test_stream_full_packet_vs_fast_tracker (test_bittrue.Streaming.test_stream_full_packet_vs_fast_tracker) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 3.400s
+
+OK

@@ -1,0 +1,6 @@
+batch 2700 coverage exact; numerical budget pass 2700 DFE saturations 0
+tracker 270 coverage exact; numerical budget pass 270 DFE saturations 0
+loaded 108 coverage exact; numerical budget pass 108 DFE saturations 0
+sensitivity 297 coverage exact; numerical budget pass 297 DFE saturations 0
+RTL memory decode agrees with CSV: 4367 cycles, 2208 valid outputs
+gain/scaling coverage: 8 and 24 rows

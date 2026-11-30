@@ -1,0 +1,140 @@
+{
+  "name": "b10_d4_recall",
+  "config": {
+    "bits": 10,
+    "guard": 0,
+    "dc_frac": 12,
+    "dc_shift": 5,
+    "shifts": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "dec": 4,
+    "iqcoef": [
+      [
+        65617,
+        -1713
+      ],
+      [
+        1718,
+        65410
+      ]
+    ],
+    "bank_policy": "recall",
+    "blank": 8
+  },
+  "formats": {
+    "adc": 10,
+    "dc_state": 22,
+    "dc_error": 23,
+    "dc_add": 23,
+    "gain_product": 33,
+    "iq_product": 33,
+    "iq_sum": 34,
+    "cfo_product": 32,
+    "cfo_sum": 33,
+    "fir_product": 32,
+    "fir_sum": 40,
+    "interstage": 14,
+    "interstage_fraction": 13,
+    "phase": 32,
+    "phase_address": 16,
+    "cal_dc_est": 18,
+    "cal_t_product": 32,
+    "cal_t_mac": 33,
+    "cal_t_sum": 47,
+    "cal_t_est_product": 36,
+    "cal_t_est_mac": 37,
+    "cal_t_sub": 38
+  },
+  "latency": 16,
+  "msb_to_lsb_input": [
+    [
+      "reset",
+      1,
+      false
+    ],
+    [
+      "valid",
+      1,
+      false
+    ],
+    [
+      "gate",
+      1,
+      false
+    ],
+    [
+      "gain_id",
+      2,
+      false
+    ],
+    [
+      "gain",
+      19,
+      true
+    ],
+    [
+      "word",
+      32,
+      true
+    ],
+    [
+      "i",
+      10,
+      true
+    ],
+    [
+      "q",
+      10,
+      true
+    ]
+  ],
+  "msb_to_lsb_expected": [
+    [
+      "valid",
+      1,
+      false
+    ],
+    [
+      "suspect",
+      1,
+      false
+    ],
+    [
+      "startup",
+      1,
+      false
+    ],
+    [
+      "n",
+      32,
+      false
+    ],
+    [
+      "signal_n",
+      32,
+      true
+    ],
+    [
+      "i",
+      14,
+      true
+    ],
+    [
+      "q",
+      14,
+      true
+    ]
+  ],
+  "input_width": 76,
+  "output_width": 95,
+  "cycles": 886,
+  "accepted": 801,
+  "outputs": 197,
+  "saturation_components": 39,
+  "independent_oracle_equal": true
+}

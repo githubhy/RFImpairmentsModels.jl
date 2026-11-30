@@ -1,0 +1,982 @@
+[
+  {
+    "name": "b10_d4_recall",
+    "config": {
+      "bits": 10,
+      "guard": 0,
+      "dc_frac": 12,
+      "dc_shift": 5,
+      "shifts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "dec": 4,
+      "iqcoef": [
+        [
+          65617,
+          -1713
+        ],
+        [
+          1718,
+          65410
+        ]
+      ],
+      "bank_policy": "recall",
+      "blank": 8
+    },
+    "formats": {
+      "adc": 10,
+      "dc_state": 22,
+      "dc_error": 23,
+      "dc_add": 23,
+      "gain_product": 33,
+      "iq_product": 33,
+      "iq_sum": 34,
+      "cfo_product": 32,
+      "cfo_sum": 33,
+      "fir_product": 32,
+      "fir_sum": 40,
+      "interstage": 14,
+      "interstage_fraction": 13,
+      "phase": 32,
+      "phase_address": 16,
+      "cal_dc_est": 18,
+      "cal_t_product": 32,
+      "cal_t_mac": 33,
+      "cal_t_sum": 47,
+      "cal_t_est_product": 36,
+      "cal_t_est_mac": 37,
+      "cal_t_sub": 38
+    },
+    "latency": 16,
+    "msb_to_lsb_input": [
+      [
+        "reset",
+        1,
+        false
+      ],
+      [
+        "valid",
+        1,
+        false
+      ],
+      [
+        "gate",
+        1,
+        false
+      ],
+      [
+        "gain_id",
+        2,
+        false
+      ],
+      [
+        "gain",
+        19,
+        true
+      ],
+      [
+        "word",
+        32,
+        true
+      ],
+      [
+        "i",
+        10,
+        true
+      ],
+      [
+        "q",
+        10,
+        true
+      ]
+    ],
+    "msb_to_lsb_expected": [
+      [
+        "valid",
+        1,
+        false
+      ],
+      [
+        "suspect",
+        1,
+        false
+      ],
+      [
+        "startup",
+        1,
+        false
+      ],
+      [
+        "n",
+        32,
+        false
+      ],
+      [
+        "signal_n",
+        32,
+        true
+      ],
+      [
+        "i",
+        14,
+        true
+      ],
+      [
+        "q",
+        14,
+        true
+      ]
+    ],
+    "input_width": 76,
+    "output_width": 95,
+    "cycles": 886,
+    "accepted": 801,
+    "outputs": 197,
+    "saturation_components": 39,
+    "independent_oracle_equal": true
+  },
+  {
+    "name": "b12_d4_recall",
+    "config": {
+      "bits": 12,
+      "guard": 0,
+      "dc_frac": 12,
+      "dc_shift": 5,
+      "shifts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "dec": 4,
+      "iqcoef": [
+        [
+          65617,
+          -1713
+        ],
+        [
+          1718,
+          65410
+        ]
+      ],
+      "bank_policy": "recall",
+      "blank": 8
+    },
+    "formats": {
+      "adc": 12,
+      "dc_state": 24,
+      "dc_error": 25,
+      "dc_add": 25,
+      "gain_product": 35,
+      "iq_product": 35,
+      "iq_sum": 36,
+      "cfo_product": 34,
+      "cfo_sum": 35,
+      "fir_product": 34,
+      "fir_sum": 42,
+      "interstage": 16,
+      "interstage_fraction": 15,
+      "phase": 32,
+      "phase_address": 16,
+      "cal_dc_est": 20,
+      "cal_t_product": 34,
+      "cal_t_mac": 35,
+      "cal_t_sum": 49,
+      "cal_t_est_product": 38,
+      "cal_t_est_mac": 39,
+      "cal_t_sub": 40
+    },
+    "latency": 16,
+    "msb_to_lsb_input": [
+      [
+        "reset",
+        1,
+        false
+      ],
+      [
+        "valid",
+        1,
+        false
+      ],
+      [
+        "gate",
+        1,
+        false
+      ],
+      [
+        "gain_id",
+        2,
+        false
+      ],
+      [
+        "gain",
+        19,
+        true
+      ],
+      [
+        "word",
+        32,
+        true
+      ],
+      [
+        "i",
+        12,
+        true
+      ],
+      [
+        "q",
+        12,
+        true
+      ]
+    ],
+    "msb_to_lsb_expected": [
+      [
+        "valid",
+        1,
+        false
+      ],
+      [
+        "suspect",
+        1,
+        false
+      ],
+      [
+        "startup",
+        1,
+        false
+      ],
+      [
+        "n",
+        32,
+        false
+      ],
+      [
+        "signal_n",
+        32,
+        true
+      ],
+      [
+        "i",
+        16,
+        true
+      ],
+      [
+        "q",
+        16,
+        true
+      ]
+    ],
+    "input_width": 80,
+    "output_width": 99,
+    "cycles": 886,
+    "accepted": 801,
+    "outputs": 197,
+    "saturation_components": 37,
+    "independent_oracle_equal": true
+  },
+  {
+    "name": "b14_d1_reset",
+    "config": {
+      "bits": 14,
+      "guard": 2,
+      "dc_frac": 12,
+      "dc_shift": 5,
+      "shifts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "dec": 1,
+      "iqcoef": [
+        [
+          65617,
+          -1713
+        ],
+        [
+          1718,
+          65410
+        ]
+      ],
+      "bank_policy": "reset",
+      "blank": 8
+    },
+    "formats": {
+      "adc": 14,
+      "dc_state": 26,
+      "dc_error": 27,
+      "dc_add": 27,
+      "gain_product": 39,
+      "iq_product": 39,
+      "iq_sum": 40,
+      "cfo_product": 38,
+      "cfo_sum": 39,
+      "fir_product": 38,
+      "fir_sum": 46,
+      "interstage": 20,
+      "interstage_fraction": 17,
+      "phase": 32,
+      "phase_address": 16,
+      "cal_dc_est": 24,
+      "cal_t_product": 38,
+      "cal_t_mac": 39,
+      "cal_t_sum": 53,
+      "cal_t_est_product": 42,
+      "cal_t_est_mac": 43,
+      "cal_t_sub": 44
+    },
+    "latency": 16,
+    "msb_to_lsb_input": [
+      [
+        "reset",
+        1,
+        false
+      ],
+      [
+        "valid",
+        1,
+        false
+      ],
+      [
+        "gate",
+        1,
+        false
+      ],
+      [
+        "gain_id",
+        2,
+        false
+      ],
+      [
+        "gain",
+        19,
+        true
+      ],
+      [
+        "word",
+        32,
+        true
+      ],
+      [
+        "i",
+        14,
+        true
+      ],
+      [
+        "q",
+        14,
+        true
+      ]
+    ],
+    "msb_to_lsb_expected": [
+      [
+        "valid",
+        1,
+        false
+      ],
+      [
+        "suspect",
+        1,
+        false
+      ],
+      [
+        "startup",
+        1,
+        false
+      ],
+      [
+        "n",
+        32,
+        false
+      ],
+      [
+        "signal_n",
+        32,
+        true
+      ],
+      [
+        "i",
+        20,
+        true
+      ],
+      [
+        "q",
+        20,
+        true
+      ]
+    ],
+    "input_width": 84,
+    "output_width": 107,
+    "cycles": 886,
+    "accepted": 801,
+    "outputs": 786,
+    "saturation_components": 0,
+    "independent_oracle_equal": true
+  },
+  {
+    "name": "b12_d1_recall",
+    "config": {
+      "bits": 12,
+      "guard": 0,
+      "dc_frac": 12,
+      "dc_shift": 5,
+      "shifts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "dec": 1,
+      "iqcoef": [
+        [
+          65617,
+          -1713
+        ],
+        [
+          1718,
+          65410
+        ]
+      ],
+      "bank_policy": "recall",
+      "blank": 8
+    },
+    "formats": {
+      "adc": 12,
+      "dc_state": 24,
+      "dc_error": 25,
+      "dc_add": 25,
+      "gain_product": 35,
+      "iq_product": 35,
+      "iq_sum": 36,
+      "cfo_product": 34,
+      "cfo_sum": 35,
+      "fir_product": 34,
+      "fir_sum": 42,
+      "interstage": 16,
+      "interstage_fraction": 15,
+      "phase": 32,
+      "phase_address": 16,
+      "cal_dc_est": 20,
+      "cal_t_product": 34,
+      "cal_t_mac": 35,
+      "cal_t_sum": 49,
+      "cal_t_est_product": 38,
+      "cal_t_est_mac": 39,
+      "cal_t_sub": 40
+    },
+    "latency": 16,
+    "msb_to_lsb_input": [
+      [
+        "reset",
+        1,
+        false
+      ],
+      [
+        "valid",
+        1,
+        false
+      ],
+      [
+        "gate",
+        1,
+        false
+      ],
+      [
+        "gain_id",
+        2,
+        false
+      ],
+      [
+        "gain",
+        19,
+        true
+      ],
+      [
+        "word",
+        32,
+        true
+      ],
+      [
+        "i",
+        12,
+        true
+      ],
+      [
+        "q",
+        12,
+        true
+      ]
+    ],
+    "msb_to_lsb_expected": [
+      [
+        "valid",
+        1,
+        false
+      ],
+      [
+        "suspect",
+        1,
+        false
+      ],
+      [
+        "startup",
+        1,
+        false
+      ],
+      [
+        "n",
+        32,
+        false
+      ],
+      [
+        "signal_n",
+        32,
+        true
+      ],
+      [
+        "i",
+        16,
+        true
+      ],
+      [
+        "q",
+        16,
+        true
+      ]
+    ],
+    "input_width": 80,
+    "output_width": 99,
+    "cycles": 886,
+    "accepted": 801,
+    "outputs": 786,
+    "saturation_components": 36,
+    "independent_oracle_equal": true
+  },
+  {
+    "name": "rails_saturation",
+    "config": {
+      "bits": 12,
+      "guard": 0,
+      "dc_frac": 2,
+      "dc_shift": 1,
+      "shifts": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "dec": 1,
+      "iqcoef": [
+        [
+          262143,
+          -262144
+        ],
+        [
+          262143,
+          262143
+        ]
+      ],
+      "bank_policy": "recall",
+      "blank": 0
+    },
+    "formats": {
+      "adc": 12,
+      "dc_state": 14,
+      "dc_error": 15,
+      "dc_add": 15,
+      "gain_product": 35,
+      "iq_product": 35,
+      "iq_sum": 36,
+      "cfo_product": 34,
+      "cfo_sum": 35,
+      "fir_product": 34,
+      "fir_sum": 42,
+      "interstage": 16,
+      "interstage_fraction": 15,
+      "phase": 32,
+      "phase_address": 16,
+      "cal_dc_est": 20,
+      "cal_t_product": 34,
+      "cal_t_mac": 35,
+      "cal_t_sum": 49,
+      "cal_t_est_product": 38,
+      "cal_t_est_mac": 39,
+      "cal_t_sub": 40
+    },
+    "latency": 16,
+    "msb_to_lsb_input": [
+      [
+        "reset",
+        1,
+        false
+      ],
+      [
+        "valid",
+        1,
+        false
+      ],
+      [
+        "gate",
+        1,
+        false
+      ],
+      [
+        "gain_id",
+        2,
+        false
+      ],
+      [
+        "gain",
+        19,
+        true
+      ],
+      [
+        "word",
+        32,
+        true
+      ],
+      [
+        "i",
+        12,
+        true
+      ],
+      [
+        "q",
+        12,
+        true
+      ]
+    ],
+    "msb_to_lsb_expected": [
+      [
+        "valid",
+        1,
+        false
+      ],
+      [
+        "suspect",
+        1,
+        false
+      ],
+      [
+        "startup",
+        1,
+        false
+      ],
+      [
+        "n",
+        32,
+        false
+      ],
+      [
+        "signal_n",
+        32,
+        true
+      ],
+      [
+        "i",
+        16,
+        true
+      ],
+      [
+        "q",
+        16,
+        true
+      ]
+    ],
+    "input_width": 80,
+    "output_width": 99,
+    "cycles": 81,
+    "accepted": 64,
+    "outputs": 64,
+    "saturation_components": 170,
+    "independent_oracle_equal": true
+  },
+  {
+    "name": "scale_headroom",
+    "config": {
+      "bits": 12,
+      "guard": 2,
+      "dc_frac": 12,
+      "dc_shift": 3,
+      "shifts": [
+        1,
+        2,
+        1,
+        0,
+        1
+      ],
+      "dec": 4,
+      "iqcoef": [
+        [
+          65617,
+          -1713
+        ],
+        [
+          1718,
+          65410
+        ]
+      ],
+      "bank_policy": "recall",
+      "blank": 0
+    },
+    "formats": {
+      "adc": 12,
+      "dc_state": 24,
+      "dc_error": 25,
+      "dc_add": 25,
+      "gain_product": 37,
+      "iq_product": 37,
+      "iq_sum": 38,
+      "cfo_product": 36,
+      "cfo_sum": 37,
+      "fir_product": 36,
+      "fir_sum": 44,
+      "interstage": 18,
+      "interstage_fraction": 15,
+      "phase": 32,
+      "phase_address": 16,
+      "cal_dc_est": 22,
+      "cal_t_product": 36,
+      "cal_t_mac": 37,
+      "cal_t_sum": 51,
+      "cal_t_est_product": 40,
+      "cal_t_est_mac": 41,
+      "cal_t_sub": 42
+    },
+    "latency": 16,
+    "msb_to_lsb_input": [
+      [
+        "reset",
+        1,
+        false
+      ],
+      [
+        "valid",
+        1,
+        false
+      ],
+      [
+        "gate",
+        1,
+        false
+      ],
+      [
+        "gain_id",
+        2,
+        false
+      ],
+      [
+        "gain",
+        19,
+        true
+      ],
+      [
+        "word",
+        32,
+        true
+      ],
+      [
+        "i",
+        12,
+        true
+      ],
+      [
+        "q",
+        12,
+        true
+      ]
+    ],
+    "msb_to_lsb_expected": [
+      [
+        "valid",
+        1,
+        false
+      ],
+      [
+        "suspect",
+        1,
+        false
+      ],
+      [
+        "startup",
+        1,
+        false
+      ],
+      [
+        "n",
+        32,
+        false
+      ],
+      [
+        "signal_n",
+        32,
+        true
+      ],
+      [
+        "i",
+        18,
+        true
+      ],
+      [
+        "q",
+        18,
+        true
+      ]
+    ],
+    "input_width": 80,
+    "output_width": 103,
+    "cycles": 517,
+    "accepted": 500,
+    "outputs": 125,
+    "saturation_components": 0,
+    "independent_oracle_equal": true
+  },
+  {
+    "name": "impulse",
+    "config": {
+      "bits": 12,
+      "guard": 0,
+      "dc_frac": 16,
+      "dc_shift": 12,
+      "shifts": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "dec": 4,
+      "iqcoef": [
+        [
+          65536,
+          0
+        ],
+        [
+          0,
+          65536
+        ]
+      ],
+      "bank_policy": "recall",
+      "blank": 0
+    },
+    "formats": {
+      "adc": 12,
+      "dc_state": 28,
+      "dc_error": 29,
+      "dc_add": 29,
+      "gain_product": 35,
+      "iq_product": 35,
+      "iq_sum": 36,
+      "cfo_product": 34,
+      "cfo_sum": 35,
+      "fir_product": 34,
+      "fir_sum": 42,
+      "interstage": 16,
+      "interstage_fraction": 15,
+      "phase": 32,
+      "phase_address": 16,
+      "cal_dc_est": 20,
+      "cal_t_product": 34,
+      "cal_t_mac": 35,
+      "cal_t_sum": 49,
+      "cal_t_est_product": 38,
+      "cal_t_est_mac": 39,
+      "cal_t_sub": 40
+    },
+    "latency": 16,
+    "msb_to_lsb_input": [
+      [
+        "reset",
+        1,
+        false
+      ],
+      [
+        "valid",
+        1,
+        false
+      ],
+      [
+        "gate",
+        1,
+        false
+      ],
+      [
+        "gain_id",
+        2,
+        false
+      ],
+      [
+        "gain",
+        19,
+        true
+      ],
+      [
+        "word",
+        32,
+        true
+      ],
+      [
+        "i",
+        12,
+        true
+      ],
+      [
+        "q",
+        12,
+        true
+      ]
+    ],
+    "msb_to_lsb_expected": [
+      [
+        "valid",
+        1,
+        false
+      ],
+      [
+        "suspect",
+        1,
+        false
+      ],
+      [
+        "startup",
+        1,
+        false
+      ],
+      [
+        "n",
+        32,
+        false
+      ],
+      [
+        "signal_n",
+        32,
+        true
+      ],
+      [
+        "i",
+        16,
+        true
+      ],
+      [
+        "q",
+        16,
+        true
+      ]
+    ],
+    "input_width": 80,
+    "output_width": 99,
+    "cycles": 225,
+    "accepted": 209,
+    "outputs": 53,
+    "saturation_components": 0,
+    "independent_oracle_equal": true
+  }
+]
